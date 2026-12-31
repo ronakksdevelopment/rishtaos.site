@@ -1,0 +1,26 @@
+{
+  "app_name": "RishtaOs",
+  "app_id": "com.ronakksdevelopment.rishtaos",
+  "web_url": "https://ronakksdevelopment.github.io/rishtaos.site/",
+  "site_dir": ".",
+  "build_apk": true,
+  "build_exe": false,
+  "icon": ".github/app-icon.png",
+  "version": "",
+  "splash_color": "#08060E",
+  "splash_logo": true,
+  "permissions": [
+    "camera",
+    "notifications",
+    "vibration",
+    "body_sensors",
+    "wake_lock",
+    "downloads"
+  ],
+  "windows_permissions": [],
+  "android_orientation": "auto",
+  "exe_width": 1200,
+  "exe_height": 800,
+  "exe_maximized": false,
+  "exe_resizable": true
+}
